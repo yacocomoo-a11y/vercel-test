@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="container">
       <span className="badge">Next.js · Vercel</span>
-      <h1>배포 테스트 성공 🎉</h1>
+      <h1>줴줴이야</h1>
       <p>
         이 페이지가 보이면 GitHub → Vercel 연결이 잘 된 거예요.
         <br />
